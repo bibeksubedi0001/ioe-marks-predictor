@@ -40,13 +40,13 @@ Every row of the grade sheet (theory and practical are separate rows) gets a let
 | 50 – 59.9 | B-    | 2.7 – 2.99  |
 | 40 – 49.9 | C+    | 2.3 – 2.69  |
 
-The GPA is the plain average of all rows' grade points, rounded to two decimals, and the overall grade is read from the same table.
+The GPA is the plain average of all rows' grade points, rounded to two decimals. Every row counts the same, whatever its full marks. The overall grade is read from the rounded GPA using the same table, so an average of 3.699 is printed as 3.70 with grade A-.
 
 A sheet with a failed paper has no GPA and no overall grade. The failed row shows `NU` (not used) for its assessment marks and a `*` after its final marks, with no total and no grade.
 
 A back-exam sheet lists only the papers that were retaken, but its GPA covers every row of those subjects, practical rows included. To reproduce one, fill in only those subjects together with their practical marks.
 
-These rules were checked against real IOE grade sheets: a full regular sheet (GPA 3.09), a regular sheet with a failed paper (no GPA) and the back sheet that followed it (GPA 3.29).
+These rules were checked against real IOE grade sheets: two full regular sheets (GPA 3.09 and 3.7), a regular sheet with a failed paper (no GPA) and the back sheet that followed it (GPA 3.29).
 
 ## Subject Data
 

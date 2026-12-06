@@ -1661,9 +1661,10 @@
 
             if (count > 0) {
                 // Plain average of every row's grade point, rounded half up to two decimals.
+                // The grade is read from that rounded figure (3.699 prints as 3.70, A-).
                 // A sheet with a failed row has no GPA and no grade.
-                var gpa = gpSum / count;
-                var gpaText = failed ? '\u2014' : (Math.round(gpa * 100 + 1e-7) / 100).toFixed(2);
+                var gpa = Math.round(gpSum / count * 100 + 1e-7) / 100;
+                var gpaText = failed ? '\u2014' : gpa.toFixed(2);
                 var gradeText = failed ? '\u2014' : getOverallGrade(gpa);
                 var resultText = failed ? 'Fail' : 'Pass';
                 var gpaEl = document.getElementById('footerGPA');
