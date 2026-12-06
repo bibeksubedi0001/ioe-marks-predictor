@@ -1,0 +1,866 @@
+{
+  "curriculum": "IOE (Tribhuvan University) bachelor programmes, 2080 curriculum",
+  "source": "https://ioe.tu.edu.np/pages/bachelor-2594",
+  "generated": "2026-12-06",
+  "programmes": {
+    "BCE": {
+      "name": "Civil Engineering",
+      "source": "https://ioe.tu.edu.np/pages/civil-engineering-curriculum-structure-2583",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 103", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEE 103", "title": "Basic Electrical and Electronics Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 101", "title": "Engineering Mechanics", "credit": 4, "L": 4, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 102", "title": "Engineering Geology I", "credit": 2, "L": 2, "T": 0, "P": 1, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 103", "title": "Civil Engineering Materials", "credit": 2, "L": 2, "T": 0, "P": 1, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 152", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 158", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCE 151", "title": "Strength of Materials", "credit": 3, "L": 3, "T": 1, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 152", "title": "Engineering Geology II", "credit": 2, "L": 2, "T": 0, "P": 1, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 153", "title": "Engineering Survey I", "credit": 3, "L": 3, "T": 1, "P": 4, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 202", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCE 201", "title": "Fluid Mechanics", "credit": 4, "L": 4, "T": 2, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 202", "title": "Theory of Structures I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 203", "title": "Engineering Survey II", "credit": 3, "L": 3, "T": 1, "P": 4, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCE 204", "title": "Computer Aided Civil Drawing", "credit": 2, "L": 2, "T": 0, "P": 3, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCE 205", "title": "Concrete Technology", "credit": 2, "L": 2, "T": 0, "P": 1.5, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENSH 251", "title": "Communication English", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENSH 253", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 251", "title": "Hydraulics", "credit": 4, "L": 4, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 252", "title": "Theory of Structures II", "credit": 4, "L": 4, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 253", "title": "Soil Mechanics", "credit": 4, "L": 4, "T": 2, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 254", "title": "Water Supply Engineering", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 255", "title": "Building Technology", "credit": 2, "L": 2, "T": 2, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 256", "title": "Survey Camp", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 50}
+        ],
+        "sem5": [
+          {"code": "ENCE 301", "title": "Design of Timber and Masonry Structures", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 302", "title": "Foundation Engineering", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 303", "title": "Design of Steel Structures", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 304", "title": "Transportation Engineering I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 305", "title": "Sanitary Engineering", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 306", "title": "Engineering Hydrology", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 307", "title": "Engineering Economics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENCE 351", "title": "Estimating and Costing", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 352", "title": "Design of RCC Structures", "credit": 4, "L": 4, "T": 2, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 353", "title": "Transportation Engineering II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 354", "title": "Irrigation and Drainage Engineering", "credit": 4, "L": 4, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 355", "title": "Professional and Social Engineering", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 365-389", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENCE 401", "title": "Operations Research", "credit": 2, "L": 2, "T": 1, "P": 1, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 402", "title": "Project and Construction Engineering", "credit": 4, "L": 4, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 403", "title": "Hydropower Engineering", "credit": 4, "L": 4, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 411-434", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 435-449", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 404", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem8": [
+          {"code": "ENCE 461", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENCE 462", "title": "Internship", "credit": 6, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 100}
+        ]
+      }
+    },
+    "BCT": {
+      "name": "Computer Engineering",
+      "source": "https://ioe.tu.edu.np/pages/computer-engineering-curriculum-structure-2635",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 101", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 101", "title": "Fundamental of Electrical and Electronics Engineering", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENSH 102", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 106", "title": "Engineering Workshop", "credit": 1, "L": 1, "T": 0, "P": 3, "thAsst": 20, "thFinal": 0, "prAsst": 30, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCT 151", "title": "Object Oriented Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 152", "title": "Digital Logic", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 151", "title": "Electronic Device and Circuits", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENSH 153", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 154", "title": "Electrical Circuits and Machines", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 204", "title": "Communication English", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 201", "title": "Computer Graphics and Visualization", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCT 202", "title": "Foundation of Data Science", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCT 203", "title": "Theory of Computation", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEX 201", "title": "Microprocessors", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENSH 252", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 252", "title": "Instrumentation", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 254", "title": "Electromagnetics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 252", "title": "Data Structure and Algorithm", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCT 253", "title": "Data Communication", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 254", "title": "Operating System", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENSH 304", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCT 301", "title": "Database Management System", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCT 302", "title": "Web Application Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCT 303", "title": "Computer Organization and Architecture", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 304", "title": "Computer Networks", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCT 325-344", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENCE 356", "title": "Engineering Economics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCT 351", "title": "Artificial Intelligence", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCT 352", "title": "Software Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 353", "title": "Simulation and Modeling", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 354", "title": "Minor Project", "credit": 1, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCT 385-399", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENEX 416", "title": "Digital Signal Analysis and Processing", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 411", "title": "Distributed and Cloud Computing", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 412", "title": "ICT Project Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEX 417", "title": "Energy, Environment and Social Engineering", "credit": 3, "L": 3, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCT 435-444", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 413", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem8": [
+          {"code": "ENCT 463", "title": "Network and Cyber Security", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 465-474", "title": "Elective IV", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 462", "title": "Internship", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENCT 461", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50}
+        ]
+      }
+    },
+    "BEI": {
+      "name": "Electronics, Communication and Information Engineering",
+      "source": "https://ioe.tu.edu.np/pages/electronics-engineering-curriculum-structure-2660",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 102", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 101", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 101", "title": "Fundamental of Electrical and Electronics Engineering", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 106", "title": "Engineering Workshop", "credit": 1, "L": 1, "T": 0, "P": 3, "thAsst": 20, "thFinal": 0, "prAsst": 30, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCT 151", "title": "Object Oriented Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 151", "title": "Electronic Device and Circuits", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 152", "title": "Digital Logic", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEE 154", "title": "Electrical Circuits and Machines", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENSH 153", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 204", "title": "Communication English", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 201", "title": "Computer Graphics and Visualization", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 201", "title": "Microprocessors", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 202", "title": "Advanced Electronics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 204", "title": "Control System", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENSH 252", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCT 251", "title": "Discrete Structure", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEX 252", "title": "Instrumentation", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 253", "title": "Computer Organization & Architecture", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 254", "title": "Electromagnetics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 255", "title": "Signals and Systems", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENSH 304", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCT 305", "title": "Artificial Intelligence", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 301", "title": "Filter Design", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 302", "title": "Embedded Systems", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 303", "title": "Propagation and Antenna", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 325-344", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENCT 355", "title": "ICT Project Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 356", "title": "Engineering Economics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEX 351", "title": "Communication Systems", "credit": 4, "L": 4, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 352", "title": "Telecommunication and Computer Networks", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 353", "title": "Minor Project", "credit": 1, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 385-399", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENEX 411", "title": "RF and Microwave Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 412", "title": "Robotics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 413", "title": "Digital Signal Processing", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 435-444", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 414", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 415", "title": "Wireless Communication", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem8": [
+          {"code": "ENEX 463", "title": "Energy, Environment and Social Engineering", "credit": 3, "L": 3, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEX 462", "title": "Internship", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENEX 465-484", "title": "Elective IV", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 461", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50}
+        ]
+      }
+    },
+    "BEL": {
+      "name": "Electrical Engineering",
+      "source": "https://ioe.tu.edu.np/pages/electrical-engineering-curriculum-structure-2659",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 102", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 101", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCE 104", "title": "Applied Mechanics", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEE 101", "title": "Electric Circuit I", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 153", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEX 154", "title": "Electronics Circuits", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCT 153", "title": "Advanced Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEE 151", "title": "Electric Circuit II", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 152", "title": "Electrical Installation Workshop", "credit": 1, "L": 0, "T": 0, "P": 3, "thAsst": 0, "thFinal": 0, "prAsst": 30, "prFinal": 20}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEE 201", "title": "Instrumentation and Measurement", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 202", "title": "Electrical Machine I", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 203", "title": "Electrical Engineering Material", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEE 205", "title": "Power System Analysis I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEX 203", "title": "Logic Circuit", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENSH 251", "title": "Communication English", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENSH 252", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENSH 253", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEX 251", "title": "Microprocessors and Microcontrollers", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEE 251", "title": "Control System", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 252", "title": "Power System Analysis II", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 253", "title": "Electric Machine II", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENEX 304", "title": "Digital Signal Processing and Application", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 310", "title": "Engineering Thermodynamics and Heat Transfer", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 301", "title": "Project Engineering and Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEE 302", "title": "Power Electronics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 304", "title": "Digital Control System", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 305", "title": "Switchgear and Protection", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 306", "title": "Electric Machine Design", "credit": 3, "L": 3, "T": 0, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENCE 356", "title": "Engineering Economics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEE 351", "title": "Industrial Instrumentation and Automation", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEE 352", "title": "Industrial Electrification", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 353", "title": "Electrical Drives", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 354", "title": "Electric Power Distribution System", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 355", "title": "Minor Project", "credit": 1, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEE 365-384", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENEE 411", "title": "Power Plant Engineering", "credit": 4, "L": 4, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEE 412", "title": "Power System Operation and Control", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 413", "title": "High Voltage Engineering", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEE 414", "title": "Transmission System Design", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 425-434", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 435-444", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 415", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem8": [
+          {"code": "ENEE 463", "title": "Engineering Profession and Society", "credit": 3, "L": 3, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEE 462", "title": "Internship", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENEE 461", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50}
+        ]
+      }
+    },
+    "BME": {
+      "name": "Mechanical Engineering",
+      "source": "https://ioe.tu.edu.np/pages/mechanical-engineering-curriculum-structure-2661",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 103", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 101", "title": "Fundamental of Electrical and Electronics Engineering", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 101", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 103", "title": "Engineering Mechanics I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 152", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 151", "title": "Engineering Thermodynamics I", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 152", "title": "Machine Drawing", "credit": 2, "L": 2, "T": 4, "P": 0, "thAsst": 60, "thFinal": 40, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 153", "title": "Engineering Mechanics II", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 155", "title": "Workshop Technology", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 201", "title": "Material Science", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 202", "title": "Manufacturing and Production Processes", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 203", "title": "Engineering Thermodynamics II", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 204", "title": "Metrology", "credit": 3, "L": 3, "T": 0, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 205", "title": "Strength of Materials", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENSH 253", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEE 254", "title": "Electrical Machines", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 251", "title": "Mechanics of Solids", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 252", "title": "Instrumentation and Sensors", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 253", "title": "Computer Aided Design", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 254", "title": "Fluid Mechanics with Engineering Applications", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENEE 307", "title": "Control System and Automation", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENSH 301", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 301", "title": "Automotive Technology", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 302", "title": "Fluid Machines", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 303", "title": "Theory of Machines and Mechanism", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 304", "title": "Organization and Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 303", "title": "Technical English", "credit": 1, "L": 1, "T": 0, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENME 356", "title": "Professional Engineering Economics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 351", "title": "Industrial Engineering and Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 352", "title": "Heat and Mass Transfer", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 353", "title": "Machine Design I", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 354", "title": "Machine Dynamics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 355", "title": "Minor Project", "credit": 1, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 365-384", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENME 411", "title": "Entrepreneurship Development", "credit": 2, "L": 2, "T": 0, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 412", "title": "Finite Element Method", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 413", "title": "Applied Computational Fluid Dynamics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 414", "title": "Energy Resources and Technology", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 415", "title": "Machine Design II", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 425-444", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 416", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem8": [
+          {"code": "ENME 463", "title": "Project Management and Professional Practice", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 465-474", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 461", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENME 462", "title": "Industrial Attachment", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50}
+        ]
+      }
+    },
+    "BAR": {
+      "name": "Architecture",
+      "source": "https://ioe.tu.edu.np/pages/architecture-curriculum-structure-2665",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 104", "title": "Mathematics for Architecture I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 101", "title": "Design Studio I", "credit": 8, "L": 2, "T": 0, "P": 8, "thAsst": 0, "thFinal": 0, "prAsst": 150, "prFinal": 100},
+          {"code": "ENAR 102", "title": "Introduction to Architecture", "credit": 2, "L": 2, "T": 0, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 103", "title": "Building Material I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 104", "title": "Architectural Graphics I", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 0},
+          {"code": "ENAR 105", "title": "Free Hand Sketching I", "credit": 2, "L": 2, "T": 0, "P": 3, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 155", "title": "Mathematics for Architecture II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 151", "title": "Architectural Graphics II", "credit": 2, "L": 2, "T": 0, "P": 3, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 0},
+          {"code": "ENAR 152", "title": "Design Studio II", "credit": 8, "L": 2, "T": 0, "P": 8, "thAsst": 0, "thFinal": 0, "prAsst": 150, "prFinal": 100},
+          {"code": "ENAR 153", "title": "Building Construction I", "credit": 2, "L": 2, "T": 0, "P": 3, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENAR 154", "title": "History of Nepalese Architecture", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 155", "title": "Free Hand Sketching II", "credit": 2, "L": 2, "T": 0, "P": 3, "thAsst": 0, "thFinal": 0, "prAsst": 60, "prFinal": 40},
+          {"code": "ENCE 156", "title": "Applied Mechanics", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENAR 201", "title": "Design Studio III", "credit": 8, "L": 0, "T": 0, "P": 10, "thAsst": 0, "thFinal": 0, "prAsst": 250, "prFinal": 0},
+          {"code": "ENAR 202", "title": "History of Eastern Architecture", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 203", "title": "Building Materials II", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 204", "title": "Design Theory I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 205", "title": "Building Science I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 206", "title": "Building Construction II", "credit": 2, "L": 2, "T": 0, "P": 3, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCE 208", "title": "Structure I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENAR 251", "title": "Design Studio IV", "credit": 8, "L": 0, "T": 0, "P": 10, "thAsst": 0, "thFinal": 0, "prAsst": 250, "prFinal": 0},
+          {"code": "ENAR 252", "title": "Building Science II", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 253", "title": "History of Western Architecture", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 254", "title": "Design Theory II", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 255", "title": "Computer Aided Design and Drafting", "credit": 2, "L": 2, "T": 0, "P": 2, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCE 260", "title": "Structure II", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 261", "title": "Surveying", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENAR 301", "title": "Design Studio V", "credit": 8, "L": 0, "T": 0, "P": 10, "thAsst": 0, "thFinal": 0, "prAsst": 250, "prFinal": 0},
+          {"code": "ENAR 302", "title": "Contemporary Architecture", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 303", "title": "Building Construction III", "credit": 2, "L": 2, "T": 0, "P": 3, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENAR 304", "title": "Working Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 0},
+          {"code": "ENAR 305", "title": "Sociology and Culture", "credit": 2, "L": 2, "T": 0, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 302", "title": "Communication English", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENAR 351", "title": "Design Studio VI", "credit": 8, "L": 0, "T": 0, "P": 10, "thAsst": 0, "thFinal": 0, "prAsst": 250, "prFinal": 0},
+          {"code": "ENAR 352", "title": "Building Construction IV", "credit": 2, "L": 2, "T": 0, "P": 3, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENAR 353", "title": "Human Settlement Planning", "credit": 3, "L": 3, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 365-384", "title": "Elective I", "credit": 3, "L": 3, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 359", "title": "Estimation and Specification", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 358", "title": "Building Services I", "credit": 2, "L": 2, "T": 0, "P": 1.5, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 356", "title": "Building Services II", "credit": 2, "L": 2, "T": 0, "P": 1.5, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENAR 411", "title": "Practicum", "credit": 8, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 240, "prFinal": 160}
+        ],
+        "sem8": [
+          {"code": "ENAR 461", "title": "Architectural Conservation", "credit": 2, "L": 2, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 462", "title": "Design Studio VII", "credit": 10, "L": 0, "T": 0, "P": 12, "thAsst": 0, "thFinal": 0, "prAsst": 300, "prFinal": 0},
+          {"code": "ENAR 463", "title": "Sustainable Architecture", "credit": 2, "L": 2, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 464", "title": "Construction Management", "credit": 2, "L": 2, "T": 0, "P": 1, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 465-484", "title": "Elective II", "credit": 3, "L": 3, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 464", "title": "Building Services III", "credit": 2, "L": 2, "T": 0, "P": 1.5, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAR 467", "title": "Building Economics", "credit": 2, "L": 2, "T": 0, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem9": [
+          {"code": "ENAR 501", "title": "Seminar & Directed Studies", "credit": 1, "L": 0, "T": 0, "P": 3, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENAR 502", "title": "Design Studio VIII", "credit": 10, "L": 0, "T": 0, "P": 12, "thAsst": 0, "thFinal": 0, "prAsst": 300, "prFinal": 0},
+          {"code": "ENAR 503", "title": "Professional Practice", "credit": 2, "L": 2, "T": 0, "P": 1, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAR 504", "title": "Architectural Research for Thesis", "credit": 2, "L": 0, "T": 0, "P": 5, "thAsst": 0, "thFinal": 0, "prAsst": 60, "prFinal": 40},
+          {"code": "ENAR 525-534", "title": "Elective III", "credit": 3, "L": 3, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem10": [
+          {"code": "ENAR 561", "title": "Thesis", "credit": 16, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 240, "prFinal": 160}
+        ]
+      }
+    },
+    "BAM": {
+      "name": "Automobile Engineering",
+      "source": "https://ioe.tu.edu.np/pages/automobile-engineering-curriculum-structure-2662",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 102", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 101", "title": "Fundamental of Electrical and Electronics Engineering", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 101", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 103", "title": "Engineering Mechanics I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 153", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 151", "title": "Engineering Thermodynamics I", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 152", "title": "Machine Drawing", "credit": 2, "L": 2, "T": 4, "P": 0, "thAsst": 60, "thFinal": 40, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 153", "title": "Engineering Mechanics II", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 155", "title": "Workshop Technology", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 201", "title": "Material Science", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 202", "title": "Manufacturing and Production Processes", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 203", "title": "Engineering Thermodynamics II", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 204", "title": "Metrology", "credit": 3, "L": 3, "T": 0, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 201", "title": "Mechanics of Materials", "credit": 3, "L": 3, "T": 2, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENSH 252", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEE 254", "title": "Electrical Machines", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 252", "title": "Instrumentation and Sensors", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 255", "title": "Fluid Mechanics and Machines", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 253", "title": "Computer Aided Design", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 256", "title": "Theory of Machines and Mechanisms", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENSH 304", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 304", "title": "Organization and Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 308", "title": "Heat and Mass Transfer", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 307", "title": "Control System and Automation", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 301", "title": "Electric and Hybrid Vehicles", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 302", "title": "Automobile Engines", "credit": 3, "L": 3, "T": 0, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENSH 303", "title": "Technical English", "credit": 1, "L": 1, "T": 0, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENME 356", "title": "Professional Engineering Economics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 351", "title": "Industrial Engineering and Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAM 351", "title": "Automobile Chassis", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 352", "title": "Automobile Component Design I", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 353", "title": "Hydraulic and Pneumatic Systems", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 354", "title": "Mini Project", "credit": 1, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENAM 365-374", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENME 411", "title": "Entrepreneurship Development", "credit": 2, "L": 2, "T": 0, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAM 425-434", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 411", "title": "Automobile Repair and Service Management", "credit": 3, "L": 3, "T": 0, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 412", "title": "Vehicle Dynamics", "credit": 3, "L": 3, "T": 0, "P": 1.5, "thAsst": 20, "thFinal": 80, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 413", "title": "Automobile Component Design II", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 414", "title": "Engine Combustion & Pollution Control", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 415", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem8": [
+          {"code": "ENME 463", "title": "Project Management and Professional Practice", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAM 465-474", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAM 462", "title": "Industrial Attachment", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENAM 461", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50}
+        ]
+      }
+    },
+    "BIE": {
+      "name": "Industrial Engineering",
+      "source": "https://ioe.tu.edu.np/pages/industrial-engineering-curriculum-structure-2658",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 102", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 101", "title": "Fundamental of Electrical and Electronics Engineering", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 101", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 103", "title": "Engineering Mechanics I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 153", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 152", "title": "Machine Drawing", "credit": 2, "L": 2, "T": 4, "P": 0, "thAsst": 60, "thFinal": 40, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 153", "title": "Engineering Mechanics II", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 151", "title": "Engineering Thermodynamics I", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 155", "title": "Workshop Technology", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 202", "title": "Manufacturing and Production Processes", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENIE 202", "title": "Industrial Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 201", "title": "Material Science", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 205", "title": "Strength of Materials", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 206", "title": "Applied Thermodynamics and Heat Transfer", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENIE 203", "title": "Group Work and Presentation I", "credit": 1, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENSH 252", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEE 254", "title": "Electrical Machines", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 255", "title": "Fluid Mechanics and Machines", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENIE 252", "title": "Industrial Economics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENIE 251", "title": "Metrology and Instrumentation", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENIE 253", "title": "Work Study and Human Factor Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENIE 254", "title": "Group Work and Presentation II", "credit": 1, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENSH 304", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 303", "title": "Theory of Machines and Mechanism", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENIE 301", "title": "Supply Chain Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENIE 302", "title": "Concurrent and Value Engineering", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 309", "title": "Energy Resources and Technology", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENIE 325-334", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENIE 305", "title": "Group Work and Presentation III", "credit": 1, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENIE 351", "title": "Entrepreneurship and New Venture", "credit": 2, "L": 2, "T": 0, "P": 3, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENIE 352", "title": "Operation Research", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENIE 353", "title": "Machine Design", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENIE 354", "title": "Industrial Layout and Design", "credit": 3, "L": 3, "T": 0, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENAM 353", "title": "Hydraulic and Pneumatic Systems", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENIE 356", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENIE 385-394", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENIE 411", "title": "Industrial Law and Engineering Professional Practice", "credit": 3, "L": 3, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENIE 412", "title": "Project Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENIE 413", "title": "Quality Control and Management", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENIE 414", "title": "Maintenance and Reliability Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENIE 435-444", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENIE 445-449", "title": "Elective IV", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENIE 415", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50}
+        ],
+        "sem8": [
+          {"code": "ENIE 461", "title": "Seminar Paper", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 60, "prFinal": 40},
+          {"code": "ENIE 462", "title": "Internship", "credit": 6, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 100}
+        ]
+      }
+    },
+    "BAS": {
+      "name": "Aerospace Engineering",
+      "source": "https://ioe.tu.edu.np/pages/aerospace-engineering-curriculum-structure-2652",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 102", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEX 101", "title": "Fundamental of Electrical and Electronics Engineering", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 101", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 103", "title": "Engineering Mechanics I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 153", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 151", "title": "Engineering Thermodynamics I", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 152", "title": "Machine Drawing", "credit": 2, "L": 2, "T": 4, "P": 0, "thAsst": 60, "thFinal": 40, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 153", "title": "Engineering Mechanics II", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 155", "title": "Workshop Technology", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 201", "title": "Material Science", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 205", "title": "Strength of Materials", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 206", "title": "Applied Thermodynamics and Heat Transfer", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 201", "title": "Fundamentals of Aerospace Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 202", "title": "Introduction to CubeSats", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAS 203", "title": "Composite Materials", "credit": 2, "L": 2, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENSH 253", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENEE 254", "title": "Electrical Machines", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 253", "title": "Computer Aided Design", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 254", "title": "Fluid Mechanics with Engineering Applications", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 257", "title": "Theory of Machine", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAS 251", "title": "Monitoring and Instrumentation", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 252", "title": "Aircraft Manufacturing Process", "credit": 3, "L": 3, "T": 0, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENEE 307", "title": "Control System and Automation", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 306", "title": "Machine Design", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENSH 301", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENAS 301", "title": "Avionics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 302", "title": "Continuum Mechanics", "credit": 2, "L": 2, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 303", "title": "Aircraft Propulsion", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAS 304", "title": "Aerodynamics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENME 356", "title": "Professional Engineering Economics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAS 351", "title": "Aviation Maintenance Engineering", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAS 352", "title": "Aircraft Systems", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 353", "title": "Flight Dynamics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 354", "title": "Unmanned Aerial Systems", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 355", "title": "Finite Element Analysis", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAS 365-374", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENAS 411", "title": "Aircraft Preliminary Design", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 412", "title": "Computational Fluid Dynamics", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 413", "title": "Aircraft Structures", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 414", "title": "Human Factors in Aviation", "credit": 2, "L": 2, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAS 415", "title": "Aviation Professional Practice", "credit": 2, "L": 2, "T": 0, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAS 425-434", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAS 416", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem8": [
+          {"code": "ENAS 462", "title": "Industrial Attachment", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENAS 461", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENAS 465-474", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ]
+      }
+    },
+    "BCH": {
+      "name": "Chemical Engineering",
+      "source": "https://ioe.tu.edu.np/pages/chemical-engineering-curriculum-structure-2666",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 103", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 101", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENEE 103", "title": "Basic Electrical and Electronics Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 105", "title": "Fundamental of Thermodynamics and Heat Transfer", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 152", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 151", "title": "Computer Aided Drawing", "credit": 2, "L": 1, "T": 0, "P": 3, "thAsst": 25, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENSH 154", "title": "Organic and Inorganic Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 157", "title": "Engineering Workshop", "credit": 1, "L": 1, "T": 0, "P": 3, "thAsst": 20, "thFinal": 0, "prAsst": 30, "prFinal": 0},
+          {"code": "ENCE 154", "title": "Engineering Mechanics", "credit": 4, "L": 4, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 204", "title": "Communication English", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENSH 205", "title": "Physical and Analytical Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCH 201", "title": "Material Science and Engineering", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 202", "title": "Fluid Mechanics for Chemical Engineering", "credit": 4, "L": 4, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 203", "title": "Chemical Process Calculations I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 204", "title": "Artificial Intelligence in Chemical Engineering", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENCH 251", "title": "Mechanical Operation", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 252", "title": "Chemical Process Technology", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 253", "title": "Chemical Process Calculations II", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 254", "title": "Chemical Engineering Thermodynamics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 255", "title": "Process Heat Transfer", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 256", "title": "Instrumentation and Automation", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENSH 252", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENCH 301", "title": "Mass Transfer I", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 302", "title": "Fuels and Combustion", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 303", "title": "Transport Phenomena", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 304", "title": "Environmental Pollution and Control", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 305", "title": "Chemical Reaction Engineering I", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 306", "title": "Industrial Management and Entrepreneurship", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 304", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENCE 356", "title": "Engineering Economics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 351", "title": "Corrosion Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 352", "title": "Process Dynamics and Control", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 353", "title": "Mass Transfer II", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 354", "title": "Chemical Reaction Engineering II", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 355", "title": "Computational Fluid Dynamics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 365-374", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENCH 411", "title": "Process Equipment Design", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 425-434", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 412", "title": "Chemical Plant Design", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 413", "title": "Process Modeling and Simulation", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 414", "title": "Maintenance Engineering and Safety", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCH 415", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem8": [
+          {"code": "ENCH 463", "title": "Biochemical Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 465-474", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCH 461", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENCH 462", "title": "Internship", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50}
+        ]
+      }
+    },
+    "BGE": {
+      "name": "Geomatics Engineering",
+      "source": "https://ioe.tu.edu.np/pages/geometics-engineering-curriculum-structure-2663",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 102", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 101", "title": "Basic Geoinformation Science", "credit": 2, "L": 2, "T": 0, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0},
+          {"code": "ENME 101", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 104", "title": "Engineering Thermodynamics I", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 153", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENGE 151", "title": "Drawing for Geomatics", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 0, "thFinal": 0, "prAsst": 60, "prFinal": 40},
+          {"code": "ENME 157", "title": "Engineering Workshop", "credit": 1, "L": 1, "T": 0, "P": 3, "thAsst": 20, "thFinal": 0, "prAsst": 30, "prFinal": 0},
+          {"code": "ENEE 153", "title": "Basic Electrical and Electronics Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 154", "title": "Engineering Mechanics", "credit": 4, "L": 4, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 157", "title": "Fundamentals of Civil Engineering", "credit": 4, "L": 4, "T": 0, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 203", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 204", "title": "Communication English", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENGE 201", "title": "Basic Surveying", "credit": 3, "L": 3, "T": 0, "P": 4, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 202", "title": "Principles of Geographic Information System", "credit": 3, "L": 3, "T": 0, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 203", "title": "Signal and Transform", "credit": 3, "L": 3, "T": 0, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENSH 252", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 251", "title": "Cartography and Geo-visualization", "credit": 3, "L": 3, "T": 0, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENGE 252", "title": "Principles of Photogrammetry", "credit": 3, "L": 3, "T": 0, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 253", "title": "Control Survey", "credit": 4, "L": 4, "T": 0, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 254", "title": "Physical Geodesy", "credit": 3, "L": 3, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENGE 255", "title": "Advanced Surveying", "credit": 3, "L": 3, "T": 0, "P": 4, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENGE 301", "title": "Principles of Remote Sensing", "credit": 3, "L": 3, "T": 0, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 302", "title": "Satellite Geodesy and GNSS", "credit": 3, "L": 3, "T": 0, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENGE 303", "title": "Geospatial Database Management System", "credit": 3, "L": 3, "T": 0, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 304", "title": "Theory of Errors and Adjustment", "credit": 3, "L": 3, "T": 0, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 305", "title": "Cadastral and LIS", "credit": 4, "L": 4, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENGE 306", "title": "Construction Survey", "credit": 4, "L": 4, "T": 0, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 307", "title": "Engineering Economics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENGE 351", "title": "Advanced GIS and Remote Sensing", "credit": 3, "L": 3, "T": 0, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 352", "title": "Project Engineering and Management", "credit": 4, "L": 4, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENGE 353", "title": "Land Administration and Land Law", "credit": 4, "L": 4, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENGE 354", "title": "Ranging Techniques", "credit": 4, "L": 4, "T": 0, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENGE 355", "title": "Survey Camp", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 100},
+          {"code": "ENGE 365-374", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENCE 415", "title": "Professional and Social Engineering", "credit": 4, "L": 4, "T": 0, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENGE 411", "title": "Computational Techniques in Geomatics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENGE 412", "title": "Spatial Data Infrastructure", "credit": 4, "L": 4, "T": 0, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENGE 413", "title": "Data Mining and Machine Learning", "credit": 4, "L": 4, "T": 0, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENGE 414", "title": "Digital Terrain Model", "credit": 3, "L": 3, "T": 0, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENGE 415", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0},
+          {"code": "ENGE 425-434", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem8": [
+          {"code": "ENGE 465-484", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENGE 461", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENGE 462", "title": "Internship", "credit": 6, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50}
+        ]
+      }
+    },
+    "BAG": {
+      "name": "Agricultural Engineering",
+      "source": "https://ioe.tu.edu.np/pages/agriculture-engineering-curriculum-structure-2664",
+      "semesters": {
+        "sem1": [
+          {"code": "ENSH 101", "title": "Engineering Mathematics I", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 103", "title": "Engineering Chemistry", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCT 101", "title": "Computer Programming", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 106", "title": "Engineering Workshop", "credit": 1, "L": 1, "T": 0, "P": 3, "thAsst": 20, "thFinal": 0, "prAsst": 30, "prFinal": 0},
+          {"code": "ENME 101", "title": "Engineering Drawing", "credit": 2, "L": 2, "T": 0, "P": 4, "thAsst": 20, "thFinal": 30, "prAsst": 50, "prFinal": 0},
+          {"code": "ENCE 101", "title": "Engineering Mechanics", "credit": 4, "L": 4, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAE 101", "title": "Agricultural Engineering for Sustainable Development", "credit": 2, "L": 2, "T": 1, "P": 0, "thAsst": 20, "thFinal": 30, "prAsst": 0, "prFinal": 0}
+        ],
+        "sem2": [
+          {"code": "ENSH 151", "title": "Engineering Mathematics II", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENSH 152", "title": "Engineering Physics", "credit": 4, "L": 4, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENEE 153", "title": "Basic Electrical and Electronics Engineering", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENME 151", "title": "Engineering Thermodynamics I", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 155", "title": "Fluid Mechanics", "credit": 4, "L": 4, "T": 2, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 151", "title": "Engineering Materials", "credit": 2, "L": 2, "T": 0, "P": 1, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 152", "title": "Soil Science", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem3": [
+          {"code": "ENSH 201", "title": "Engineering Mathematics III", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 206", "title": "Hydraulics", "credit": 4, "L": 4, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 207", "title": "Engineering Survey", "credit": 3, "L": 3, "T": 1, "P": 4, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENME 207", "title": "Heating Ventilation and Cold Storage", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 201", "title": "Crop Production Technology", "credit": 2, "L": 2, "T": 1, "P": 1.5, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 202", "title": "Farm Power and Engine System", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 203", "title": "Engineering Properties of Biomaterials", "credit": 2, "L": 2, "T": 0, "P": 1.5, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem4": [
+          {"code": "ENSH 251", "title": "Communication English", "credit": 3, "L": 3, "T": 0, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENSH 252", "title": "Numerical Methods", "credit": 3, "L": 3, "T": 1, "P": 3, "thAsst": 40, "thFinal": 60, "prAsst": 50, "prFinal": 0},
+          {"code": "ENSH 253", "title": "Probability and Statistics", "credit": 3, "L": 3, "T": 1, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENCE 257", "title": "Strength of Materials and Theory of Structures", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 258", "title": "Soil Mechanics and Foundation Engineering", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENCE 259", "title": "Survey Camp", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 50},
+          {"code": "ENAE 251", "title": "Renewable Energy and Conversion Devices", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 252", "title": "Tractor Systems and Control", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem5": [
+          {"code": "ENME 307", "title": "Theory and Design of Machine Elements", "credit": 3, "L": 3, "T": 1, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 301", "title": "Hydrology and Agricultural Meteorology", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 302", "title": "Farm Machinery and Equipment", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 303", "title": "Agri-Economics and Entrepreneurship", "credit": 2, "L": 2, "T": 1, "P": 1, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 304", "title": "Irrigation and Drainage Engineering", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 305", "title": "Postharvest Engineering", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 306", "title": "Field Operation and Maintenance of Farm Machines", "credit": 1, "L": 0, "T": 0, "P": 3, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem6": [
+          {"code": "ENCE 357", "title": "Design of Structures", "credit": 3, "L": 3, "T": 2, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 351", "title": "Soil and Water Conservation Engineering", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 352", "title": "Groundwater Development and Tube well Technology", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 353", "title": "Dairy and Food Engineering", "credit": 3, "L": 3, "T": 1, "P": 2, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 354", "title": "Farm Structures and Building Technology", "credit": 3, "L": 3, "T": 1, "P": 1.5, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 355", "title": "Precision Agriculture", "credit": 2, "L": 2, "T": 1, "P": 1, "thAsst": 20, "thFinal": 30, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 365-374", "title": "Elective I", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0}
+        ],
+        "sem7": [
+          {"code": "ENAE 411", "title": "Project Engineering and Professional Practice", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAE 412", "title": "Rural Infrastructure Engineering", "credit": 3, "L": 3, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAE 413", "title": "Estimating and Costing", "credit": 2, "L": 2, "T": 2, "P": 0, "thAsst": 40, "thFinal": 60, "prAsst": 0, "prFinal": 0},
+          {"code": "ENAE 414", "title": "Agricultural Extension and Rural Development", "credit": 3, "L": 3, "T": 1, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 425-434", "title": "Elective II", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 435-444", "title": "Elective III", "credit": 3, "L": 3, "T": 2, "P": 1, "thAsst": 40, "thFinal": 60, "prAsst": 25, "prFinal": 0},
+          {"code": "ENAE 415", "title": "Project I", "credit": 2, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 50, "prFinal": 0}
+        ],
+        "sem8": [
+          {"code": "ENAE 461", "title": "Project II", "credit": 4, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 50},
+          {"code": "ENAE 462", "title": "Internship", "credit": 6, "L": 0, "T": 0, "P": 0, "thAsst": 0, "thFinal": 0, "prAsst": 100, "prFinal": 100}
+        ]
+      }
+    }
+  }
+}

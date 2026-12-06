@@ -12,8 +12,8 @@ A web tool for IOE (Institute of Engineering, Tribhuvan University) students to 
 - **Reverse Mode** — Enter your actual marksheet Asst. & Final marks to find out what your teacher originally gave you.
 - GPA calculation with overall grade
 - Print-friendly marksheet layout
-- Supports multiple faculties: BCE, BCT, BEI, BME, BAR, BAM, BIE
-- Semester selection (I/I through III/I)
+- All 12 IOE bachelor programmes: BCE, BCT, BEI, BEL, BME, BAR, BAM, BIE, BAS, BCH, BGE, BAG
+- Every semester of the 2080 curriculum: I/I through IV/II (V/II for Architecture)
 
 ## How It Works
 
@@ -27,6 +27,18 @@ IOE applies an internal moderation rule:
 
 This tool applies those rules to predict or reverse-engineer the marks.
 
+## Subject Data
+
+Subjects, credits and full marks are taken from the official IOE curriculum-structure pages ([ioe.tu.edu.np](https://ioe.tu.edu.np/pages/bachelor-2594)) and stored in `data/curriculum.json`. Pass marks are 40% of full marks.
+
+To refresh the data after IOE updates its pages:
+
+```
+python tools/build_curriculum.py
+```
+
+The script downloads the 12 programme pages, checks every course's marks against its printed total, and rewrites `data/curriculum.json` and `data/curriculum-data.js`. Afterwards, bump the `?v=` number on the `curriculum-data.js` script tag in `index.html` so browsers load the new file.
+
 ## Project Structure
 
 ```
@@ -34,8 +46,12 @@ This tool applies those rules to predict or reverse-engineer the marks.
 ├── assets/
 │   └── logo.svg              # TU logo
 ├── data/
-│   ├── subject-data.js       # Subject data (JS bundle)
-│   └── subject.json          # Raw subject data source
+│   ├── curriculum-data.js    # Subject data loaded by the page (generated)
+│   ├── curriculum.json       # Same data in readable form (generated)
+│   ├── subject-data.js       # Old campus-routine data (no longer used)
+│   └── subject.json          # Old campus-routine data (no longer used)
+├── tools/
+│   └── build_curriculum.py   # Rebuilds data/ from the official IOE pages
 ├── .github/workflows/
 │   └── deploy.yml            # GitHub Pages deploy workflow
 ├── CNAME                     # Custom domain for GitHub Pages
