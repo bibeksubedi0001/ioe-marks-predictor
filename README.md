@@ -27,6 +27,21 @@ IOE applies an internal moderation rule:
 
 This tool applies those rules to predict or reverse-engineer the marks.
 
+## GPA
+
+Every row of the grade sheet (theory and practical are separate rows) gets a letter grade and a grade point on the IOE scale. The grade point rises steadily inside each band:
+
+| Marks %   | Grade | Grade point |
+| --------- | ----- | ----------- |
+| 90 – 100  | A     | 4.0         |
+| 80 – 89.9 | A-    | 3.7 – 3.99  |
+| 70 – 79.9 | B+    | 3.3 – 3.69  |
+| 60 – 69.9 | B     | 3.0 – 3.29  |
+| 50 – 59.9 | B-    | 2.7 – 2.99  |
+| 40 – 49.9 | C+    | 2.3 – 2.69  |
+
+The GPA is the plain average of all rows' grade points, rounded to two decimals, and the overall grade is read from the same table.
+
 ## Subject Data
 
 Subjects, credits and full marks are taken from the official IOE curriculum-structure pages ([ioe.tu.edu.np](https://ioe.tu.edu.np/pages/bachelor-2594)) and stored in `data/curriculum.json`. Pass marks are 40% of full marks.
