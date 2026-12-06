@@ -42,6 +42,12 @@ Every row of the grade sheet (theory and practical are separate rows) gets a let
 
 The GPA is the plain average of all rows' grade points, rounded to two decimals, and the overall grade is read from the same table.
 
+A sheet with a failed paper has no GPA and no overall grade. The failed row shows `NU` (not used) for its assessment marks and a `*` after its final marks, with no total and no grade.
+
+A back-exam sheet lists only the papers that were retaken, but its GPA covers every row of those subjects, practical rows included. To reproduce one, fill in only those subjects together with their practical marks.
+
+These rules were checked against real IOE grade sheets: a full regular sheet (GPA 3.09), a regular sheet with a failed paper (no GPA) and the back sheet that followed it (GPA 3.29).
+
 ## Subject Data
 
 Subjects, credits and full marks are taken from the official IOE curriculum-structure pages ([ioe.tu.edu.np](https://ioe.tu.edu.np/pages/bachelor-2594)) and stored in `data/curriculum.json`. Pass marks are 40% of full marks.
