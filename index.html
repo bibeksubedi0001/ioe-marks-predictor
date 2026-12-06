@@ -2056,48 +2056,69 @@
         document.getElementById('footerDate').textContent = new Date()
             .toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }).toUpperCase();
 
-        // View counter — 7000 views before using this API
+        // View counter. Every page view is added to two independent public counters and the
+        // larger total is shown, so the count keeps running if one of the services goes away.
         (function() {
-            var counterBase = 7000;
+            var counterBase = 24000;                    // views before these counters started
+            var site = 'ioe.bibeksubedi0001.com.np';
+            var live = location.hostname === site;      // local previews and copies only read the count
+            var cacheKey = 'ioe_view_count';
+            var best = 0, pending = 2;
+
             function setViews(txt) {
                 document.getElementById('navViewCount').textContent = txt;
                 document.getElementById('viewCounter').textContent = txt;
             }
-            // Fetch count via CORS proxy (the proxy request itself registers the hit)
-            fetch('https://api.codetabs.com/v1/proxy/?quest=https://visitor-badge.laobi.icu/badge?page_id=ioe.bibeksubedi0001.com.np')
-                .then(function(r) { return r.text(); })
-                .then(function(svg) {
-                    var m = svg.match(/<text[^>]*>(\d+)<\/text>/g);
-                    if (m) {
-                        var last = m[m.length - 1].replace(/<\/?text[^>]*>/g, '');
-                        var num = parseInt(last, 10);
-                        if (!isNaN(num)) {
-                            setViews((num + counterBase).toLocaleString() + ' views');
-                            return;
-                        }
-                    }
-                    throw new Error('parse failed');
-                })
-                .catch(function() {
-                    // Fallback: try allorigins proxy
-                    fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent('https://visitor-badge.laobi.icu/badge?page_id=ioe.bibeksubedi0001.com.np'))
-                        .then(function(r) { return r.text(); })
-                        .then(function(svg) {
-                            var m = svg.match(/<text[^>]*>(\d+)<\/text>/g);
-                            if (m) {
-                                var last = m[m.length - 1].replace(/<\/?text[^>]*>/g, '');
-                                var num = parseInt(last, 10);
-                                if (!isNaN(num)) {
-                                    setViews((num + counterBase).toLocaleString() + ' views');
-                                    return;
-                                }
-                            }
-                            throw new Error('parse failed');
-                        })
-                        .catch(function() {
-                            setViews(counterBase.toLocaleString() + '+ views');
-                        });
+
+            function done(count) {
+                pending--;
+                if (typeof count === 'number' && isFinite(count) && count >= 0) {
+                    best = Math.max(best, counterBase + Math.floor(count));
+                    setViews(best.toLocaleString() + ' views');
+                    try { localStorage.setItem(cacheKey, String(best)); } catch (e) {}
+                } else if (pending === 0 && best === 0) {
+                    setViews(counterBase.toLocaleString() + '+ views');
+                }
+            }
+
+            function getJSON(url, options) {
+                options = options || {};
+                if (window.AbortController) {
+                    var ctl = new AbortController();
+                    options.signal = ctl.signal;
+                    setTimeout(function() { ctl.abort(); }, 8000);
+                }
+                return fetch(url, options).then(function(r) {
+                    if (!r.ok) throw new Error('HTTP ' + r.status);
+                    return r.json();
                 });
+            }
+
+            // Last total this browser saw: shown at once, and kept if both services are unreachable
+            try { best = parseInt(localStorage.getItem(cacheKey), 10) || 0; } catch (e) {}
+            if (best > 0) setViews(best.toLocaleString() + ' views');
+
+            // 1. Abacus (abacus.jasoncameron.dev)
+            getJSON('https://abacus.jasoncameron.dev/' + (live ? 'hit' : 'get') + '/' + site + '/views')
+                .then(function(d) { done(Number(d.value)); })
+                .catch(function() { done(null); });
+
+            // 2. Vercount (vercount.one)
+            var vercount = 'https://events.vercount.one/api/v2/log';
+            var firstVisit = false;
+            try {
+                firstVisit = !localStorage.getItem('ioe_view_seen');
+                localStorage.setItem('ioe_view_seen', '1');
+            } catch (e) {}
+            (live
+                ? getJSON(vercount, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ url: location.href, isNewUv: firstVisit })
+                })
+                : getJSON(vercount + '?url=' + encodeURIComponent('https://' + site + '/')))
+                .then(function(d) { done(Number(d.data.site_pv)); })
+                .catch(function() { done(null); });
         })();
 
         /* ============================================================
